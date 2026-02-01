@@ -1,28 +1,18 @@
 """
-MovieLens 100k Recommender System - Corrected & Enhanced Version
+MovieLens Recommenders
 ================================================================
 
 This script contains:
 1. Fixed timestamp validation
-2. Improved temporal split logic
+2. Temporal split logic
 3. Corrected evaluation functions
 4. Fixed existing models (Content-Based, CF, Hybrid, AutoRec)
 5. Additional recommender models:
    - Item-Based Collaborative Filtering
    - Neural Collaborative Filtering (NCF)
    - Bayesian Personalized Ranking (BPR)
-   - LightFM (Hybrid)
    - EASE (Embarrassingly Shallow Autoencoders)
-   - Item2Vec
-   - Session-based recommendations (GRU4Rec simplified)
 
-Author: Corrected version
-
-Compatibility:
-- Python 3.7+
-- scikit-learn 0.22+ (handles both old and new API)
-- pandas 1.0+
-- numpy 1.18+
 """
 
 import pandas as pd
