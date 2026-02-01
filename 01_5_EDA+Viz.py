@@ -3,6 +3,7 @@
 
 # In[10]:
 
+# Code for exploratory data analysis and visualisation of results
 
 ratings100k = pd.read_csv('./ml-latest-small/ratings.csv')
 movies100k = pd.read_csv('./ml-latest-small/movies.csv')
@@ -271,23 +272,6 @@ plt.yscale('log')
 plt.show()
 
 
-# In[3]:
-
-
-from movielens_visualizations1 import generate_full_eda_report
-import pandas as pd
-
-# Load YOUR data
-ratings = pd.read_csv('./ml-latest-small/ratings.csv')
-movies = pd.read_csv('./ml-latest-small/movies.csv')
-
-# Generate ALL visualizations at once!
-generate_full_eda_report(
-    ratings, 
-    movies, 
-    dataset_name='MovieLens 100k',
-    output_dir='./my_figures/'
-)
 
 
 # In[19]:
