@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# Pass pre-tuned hyperparameters from previous run
+# Pass pre-tuned hyperparameters from previous run due to time constraint
 
 # In[1]:
 
